@@ -1,0 +1,37 @@
+Create a high-end, professional full-stack Web & Mobile-friendly App named "GlobalEstate / Roomly Pro" using React, Tailwind CSS, Shadcn UI, and Node.js. The UI must look exactly like the clean, professional premium room-finder app with a beautiful light/dark modern aesthetic.
+
+Key Requirements & Features to implement:
+
+1. Splash Screen & Authentication:
+- Upon opening, show an elegant splash screen with an Orange Background and a minimalist minimalist "Home/House" vector logo.
+- Post-splash, show an authentication screen supporting Google Login and Mobile Number OTP simulation.
+- Profile Setup: Users must fill in their basic bio and select their purpose. They can choose one or all 3 options simultaneously: 
+  a) Rent/Buy a Room/Property 
+  b) Rent out a Room (Become a Seller/Landlord)
+  c) Buy/Sell Land or Luxury Properties.
+
+2. Three Distinct Marketplace Categories:
+- Category 1: Affordable Rooms & PGs (Focused on students and low/mid-income people).
+- Category 2: Land & General Real Estate (Fields, Plots, Commercial land with Sq. Ft., Full Address, Photos, and Verification status).
+- Category 3: Billionaire & Famous Luxury Estates (Ultra-luxury mansions, famous heritage buildings, palaces for ultra-high-net-worth individuals like billionaires).
+
+3. Dynamic Commission & Automated Listing Fees:
+- Listing is only allowed after accepting the commission structure.
+- For Land & Luxury Sellers: If Land Price <= 5 Lakhs (3% Commission), Up to 10 Lakhs (4% Commission), Up to 1 Crore+ (8% Commission).
+- For Rent out Rooms: Rent under ₹8000/month is FREE to list. Rent above ₹8000/month cuts a flat 4% commission upon booking.
+- Integration simulation for direct split payment gateway (95% to builder/seller, X% commission directly routed to the Owner's Admin Account).
+
+4. AI Boot System for "Trending Boost" (Instagram-style Algorithm):
+- Implement an automated "Boost Boot" feature in the Seller Dashboard.
+- Sellers/Builders can click "Boost to Trending", pay a fixed ₹1000 fee simulation, and the AI Boot automatically pins their property to the "Trending Now" section globally for 2 to 2.5 months.
+- Include user ratings and review systems for all sellers to rank them in the feed.
+
+5. Communication & Global Features:
+- "Call Owner" button on every listing for direct phone/audio call simulation.
+- 100% Multilingual translation toggle supporting All Global Languages: English, Hindi, Chinese, French, Spanish, Arabic, etc.
+- Integrated AI Support Assistant (Chatbot) at the bottom right to guide confused users on how to list, buy, or check prices, providing them full automated details.
+
+6. Owner/Admin Dashboard:
+- A secure section for Me (The Owner) to track total active users, number of boosted listings, and see total commission revenue flowing directly into my account without manual intervention.
+
+Provide a fully responsive UI, functional frontend routes, a unified dashboard switcher, mock backend API endpoints, and a database schema representing this ecosystem.

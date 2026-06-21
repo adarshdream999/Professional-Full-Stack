@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "7yIviq-lgsvYt9KzBDbbR"
+uri = "file://artifacts/globalestate/public/images/room-1.png"
+type = "image"
+title = "Affordable room interior 1"
+
+[[generated]]
+id = "x5MCEIypxRGiysdQHsF_k"
+uri = "file://artifacts/globalestate/public/images/room-2.png"
+type = "image"
+title = "Affordable room interior 2"
+
+[[generated]]
+id = "lF6wP2yIPDTFdS5YUsNnX"
+uri = "file://artifacts/globalestate/public/images/land-1.png"
+type = "image"
+title = "Land plot exterior 1"
+
+[[generated]]
+id = "7UlDjurFLqk0SO4DH8JRM"
+uri = "file://artifacts/globalestate/public/images/land-2.png"
+type = "image"
+title = "Land plot exterior 2"
+
+[[generated]]
+id = "vuQwORcpZwOCnVX9tMi7E"
+uri = "file://artifacts/globalestate/public/images/luxury-1.png"
+type = "image"
+title = "Luxury mansion exterior 1"
+
+[[generated]]
+id = "aab8mig6fMMnvm2dbx3yW"
+uri = "file://artifacts/globalestate/public/images/luxury-2.png"
+type = "image"
+title = "Luxury mansion exterior 2"
